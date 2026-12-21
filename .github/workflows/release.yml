@@ -1,0 +1,25 @@
+name: Publish release
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['apk/*.apk']
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Create release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          APK=$(ls apk/DrawMyWay-v*.apk | sort -V | tail -1)
+          VER=$(echo "$APK" | sed -E 's/.*-v([0-9]+)\.apk/\1/')
+          TAG="v$VER"
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" "$APK" --clobber
+          else
+            gh release create "$TAG" "$APK" --title "DrawMyWay $TAG" --notes-file release-notes.md --latest
+          fi

@@ -1,0 +1,121 @@
+# DrawMyWay
+
+[فارسی](#فارسی) · [العربية](#العربية) · [English](#english) · [Español](#español)
+
+**⬇️ [Download / دانلود / تنزيل / Descargar](https://github.com/amirkhorasani08/drawmyway-releases/releases/latest)**
+
+---
+
+<div dir="rtl">
+
+## فارسی
+
+مسیرت را با انگشت روی نقشه بکش و با یک لینک برای کسی بفرست تا قدم‌به‌قدم دنبالش کند.
+
+### امکانات
+- کشیدن مسیر با یک انگشت روی نقشه، با زوم دو انگشتی.
+- صاف‌کردن خودکار مسیر روی خیابان‌ها و کوچه‌ها، و حفظ خط دستی هر جا خیابانی نیست.
+- جابه‌جایی بین نقشهٔ خیابانی و تصویر ماهواره‌ای.
+- اشتراک مسیر با لینک یا با یک فایل مستقل.
+- گیرنده بدون نصب هیچ برنامه‌ای، در مرورگر موقعیت زنده‌اش، فاصله تا مقصد و فاصله از مسیر را می‌بیند.
+
+### 🔒 امنیت و حریم خصوصی
+- **بدون حساب کاربری:** نه ثبت‌نام لازم است، نه ایمیل، نه شماره تلفن، نه رمز.
+- **موقعیت شما ذخیره نمی‌شود:** موقعیت فقط روی گوشی خودتان و در مرورگر گیرنده استفاده می‌شود و به هیچ سروری فرستاده یا جایی نگه داشته نمی‌شود.
+- **مسیر روی سرور نمی‌رود:** مسیر داخل خود لینک، بعد از علامت #، قرار می‌گیرد؛ مرورگرها این بخش را هیچ‌وقت برای سرور نمی‌فرستند.
+- **آمار کاملاً ناشناس:** برای شمارش تعداد کاربران فقط یک شناسهٔ تصادفی دستگاه و زمان استفاده ثبت می‌شود؛ هیچ نام، موقعیت، مخاطب یا اطلاعات شخصی دیگری جمع نمی‌شود.
+- **بدون تبلیغ و ردیاب:** هیچ کتابخانهٔ تبلیغاتی یا تحلیلی شخص ثالث در اپ نیست.
+- **دسترسی‌های کم:** فقط اینترنت و موقعیت، آن هم فقط وقتی خودتان بخواهید.
+- برای نمایش نقشه و چسباندن مسیر به خیابان، از سرویس‌های عمومی نقشه استفاده می‌شود؛ این سرویس‌ها فقط محدودهٔ نقشه یا نقاط مسیر را می‌بینند، نه هویت شما را.
+
+### نصب
+۱. آخرین فایل نصبی را از بخش ریلیزها دانلود کن.
+۲. اگر گوشی پرسید، اجازهٔ «نصب از منابع ناشناس» را بده.
+۳. فایل را باز کن و نصب کن. نیاز به اندروید ۷ یا بالاتر دارد.
+
+</div>
+
+---
+
+<div dir="rtl">
+
+## العربية
+
+ارسم طريقك بإصبعك على الخريطة وأرسله برابط إلى من تريد ليتبعه خطوة بخطوة.
+
+### المزايا
+- رسم المسار بإصبع واحد على الخريطة مع التكبير بإصبعين.
+- مطابقة المسار تلقائيًا مع الشوارع والأزقة، مع الإبقاء على الخط اليدوي حيث لا توجد شوارع.
+- التبديل بين خريطة الشوارع وصور الأقمار الصناعية.
+- مشاركة المسار برابط أو بملف مستقل.
+- يرى المستلم في المتصفح، دون تثبيت أي تطبيق، موقعه المباشر والمسافة إلى الوجهة والبعد عن المسار.
+
+### 🔒 الأمان والخصوصية
+- **بلا حساب:** لا تسجيل، ولا بريد إلكتروني، ولا رقم هاتف، ولا كلمة مرور.
+- **موقعك لا يُخزَّن:** يُستخدم الموقع على هاتفك وفي متصفح المستلم فقط، ولا يُرسَل إلى أي خادم ولا يُحفَظ في أي مكان.
+- **المسار لا يذهب إلى الخادم:** يوضع المسار داخل الرابط نفسه بعد علامة #، والمتصفحات لا ترسل هذا الجزء إلى الخادم أبدًا.
+- **إحصاءات مجهولة تمامًا:** لعدّ المستخدمين يُسجَّل معرّف عشوائي للجهاز ووقت الاستخدام فقط؛ لا اسم ولا موقع ولا جهات اتصال ولا أي بيانات شخصية.
+- **بلا إعلانات أو أدوات تتبع:** لا توجد في التطبيق أي مكتبة إعلانية أو تحليلية تابعة لجهات خارجية.
+- **أذونات قليلة:** الإنترنت والموقع فقط، وعند طلبك أنت فقط.
+- تُستخدم خدمات خرائط عامة لعرض الخريطة ومطابقة المسار مع الشوارع؛ وهي ترى نطاق الخريطة أو نقاط المسار فقط، لا هويتك.
+
+### التثبيت
+١. نزّل أحدث ملف تثبيت من قسم الإصدارات.
+٢. إذا طلب الهاتف، اسمح بالتثبيت من مصادر غير معروفة.
+٣. افتح الملف وثبّته. يتطلب أندرويد ٧ أو أحدث.
+
+</div>
+
+---
+
+## English
+
+Draw your route on the map with your finger and send it as a link, so someone can follow it step by step.
+
+### Features
+- Draw a route with one finger, with two-finger zoom.
+- Automatically snap the route to streets and alleys, keeping your hand-drawn line wherever there is no street.
+- Switch between street map and satellite imagery.
+- Share the route as a link or as a standalone file.
+- The recipient needs no app: in the browser they see their live position, distance to the destination and distance from the route.
+
+### 🔒 Security and privacy
+- **No account:** no sign-up, no email, no phone number, no password.
+- **Your location is never stored:** it is used only on your phone and in the recipient's browser, and is never sent to or kept on any server.
+- **The route never reaches a server:** it lives inside the link itself, after the # sign, and browsers never send that part to a server.
+- **Fully anonymous stats:** to count users, only a random device ID and usage time are recorded. No name, location, contacts or any other personal data.
+- **No ads, no trackers:** the app contains no third-party advertising or analytics libraries.
+- **Minimal permissions:** internet and location only, and location only when you choose.
+- Public map services are used to show the map and snap routes to streets; they see only the map area or route points, never who you are.
+
+### Install
+1. Download the latest file from Releases.
+2. If your phone asks, allow installing from unknown sources.
+3. Open the file and install. Requires Android 7.0 or later.
+
+---
+
+## Español
+
+Dibuja tu ruta en el mapa con el dedo y envíala con un enlace para que alguien la siga paso a paso.
+
+### Funciones
+- Dibuja la ruta con un dedo y haz zoom con dos.
+- Ajuste automático de la ruta a calles y callejones, conservando tu trazo a mano donde no hay calle.
+- Cambia entre mapa de calles e imagen satelital.
+- Comparte la ruta con un enlace o con un archivo independiente.
+- Quien la recibe no necesita instalar nada: en el navegador ve su posición en vivo, la distancia al destino y la distancia a la ruta.
+
+### 🔒 Seguridad y privacidad
+- **Sin cuenta:** sin registro, sin correo, sin teléfono y sin contraseña.
+- **Tu ubicación nunca se guarda:** solo se usa en tu teléfono y en el navegador de quien recibe la ruta, y nunca se envía ni se almacena en ningún servidor.
+- **La ruta no llega a ningún servidor:** va dentro del propio enlace, después del signo #, y los navegadores nunca envían esa parte al servidor.
+- **Estadísticas totalmente anónimas:** para contar usuarios solo se registra un identificador aleatorio del dispositivo y la hora de uso. Ningún nombre, ubicación, contacto ni otro dato personal.
+- **Sin anuncios ni rastreadores:** la app no incluye bibliotecas de publicidad ni de analítica de terceros.
+- **Permisos mínimos:** solo internet y ubicación, y la ubicación solo cuando tú decides.
+- Se usan servicios públicos de mapas para mostrar el mapa y ajustar la ruta a las calles; solo ven la zona del mapa o los puntos de la ruta, nunca quién eres.
+
+### Instalación
+1. Descarga el archivo más reciente desde Releases.
+2. Si el teléfono lo pide, permite instalar desde orígenes desconocidos.
+3. Abre el archivo e instálalo. Requiere Android 7.0 o superior.
