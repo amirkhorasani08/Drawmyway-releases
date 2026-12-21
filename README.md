@@ -12,12 +12,22 @@
 
 مسیرت را با انگشت روی نقشه بکش و با یک لینک برای کسی بفرست تا قدم‌به‌قدم دنبالش کند.
 
+### چرا این اپ؟
+گاهی می‌خواهی نشانی جایی را به کسی بدهی، اما نه از راهی که نقشه‌های معمول پیشنهاد می‌دهند؛ مثلاً:
+- راهی خلوت‌تر یا امن‌تر،
+- دور زدن خرابی یا تعمیرات موقت،
+- خیابان‌ها و کوچه‌هایی که در گوگل‌مپ ثبت نشده‌اند،
+- میان‌برهایی که گوگل‌مپ پیشنهاد نمی‌دهد.
+
+در این حالت‌ها بهترین راه این است که مسیر دلخواهت را از نقطهٔ ۱ تا ۲ خودت بکشی و همان را دقیقاً با او به اشتراک بگذاری.
+
 ### امکانات
 - کشیدن مسیر با یک انگشت روی نقشه، با زوم دو انگشتی.
 - صاف‌کردن خودکار مسیر روی خیابان‌ها و کوچه‌ها، و حفظ خط دستی هر جا خیابانی نیست.
 - جابه‌جایی بین نقشهٔ خیابانی و تصویر ماهواره‌ای.
 - اشتراک مسیر با لینک یا با یک فایل مستقل.
 - گیرنده بدون نصب هیچ برنامه‌ای، در مرورگر موقعیت زنده‌اش، فاصله تا مقصد و فاصله از مسیر را می‌بیند.
+- **توقفگاه‌های شماره‌دار:** در هر نقطهٔ مسیر می‌توانی توقفگاه بگذاری (۱، ۲، ۳ و...) و پیش از اشتراک برای هر کدام توضیح بنویسی؛ مثلاً «اینجا نگه دار و از مغازه خرید کن». وقتی گیرنده به ۵۰ متری هر توقفگاه برسد، توضیح همان توقفگاه روی نقشه‌اش نمایش داده می‌شود.
 
 ### 🔒 امنیت و حریم خصوصی
 - **بدون حساب کاربری:** نه ثبت‌نام لازم است، نه ایمیل، نه شماره تلفن، نه رمز.
@@ -43,12 +53,22 @@
 
 ارسم طريقك بإصبعك على الخريطة وأرسله برابط إلى من تريد ليتبعه خطوة بخطوة.
 
+### لماذا هذا التطبيق؟
+أحيانًا تريد أن تدلّ شخصًا على مكان، لكن ليس عبر الطريق الذي تقترحه الخرائط المعتادة؛ مثلًا:
+- طريق أهدأ أو أكثر أمانًا،
+- تجنّب أعطال أو أعمال صيانة مؤقتة،
+- شوارع وأزقة غير مسجّلة في خرائط جوجل،
+- طرق مختصرة لا تقترحها خرائط جوجل.
+
+في هذه الحالات أفضل حل هو أن ترسم بنفسك المسار الذي تريده من النقطة ١ إلى ٢ وتشاركه معه كما هو تمامًا.
+
 ### المزايا
 - رسم المسار بإصبع واحد على الخريطة مع التكبير بإصبعين.
 - مطابقة المسار تلقائيًا مع الشوارع والأزقة، مع الإبقاء على الخط اليدوي حيث لا توجد شوارع.
 - التبديل بين خريطة الشوارع وصور الأقمار الصناعية.
 - مشاركة المسار برابط أو بملف مستقل.
 - يرى المستلم في المتصفح، دون تثبيت أي تطبيق، موقعه المباشر والمسافة إلى الوجهة والبعد عن المسار.
+- **محطات توقف مرقّمة:** يمكنك وضع محطات توقف على المسار (١، ٢، ٣...) وكتابة وصف لكل منها قبل المشاركة؛ مثلًا «توقف هنا واشترِ من المتجر». عندما يقترب المستلم إلى مسافة ٥٠ مترًا من أي محطة، يظهر وصفها على خريطته.
 
 ### 🔒 الأمان والخصوصية
 - **بلا حساب:** لا تسجيل، ولا بريد إلكتروني، ولا رقم هاتف، ولا كلمة مرور.
@@ -72,12 +92,22 @@
 
 Draw your route on the map with your finger and send it as a link, so someone can follow it step by step.
 
+### Why this app?
+Sometimes you want to send someone directions, but not the way the usual map apps suggest. For example:
+- a quieter or safer route,
+- avoiding a breakdown or temporary roadworks,
+- streets and alleys that are not on Google Maps,
+- shortcuts Google Maps never suggests.
+
+In these cases the best option is to draw your own custom route from point 1 to point 2 and share exactly that.
+
 ### Features
 - Draw a route with one finger, with two-finger zoom.
 - Automatically snap the route to streets and alleys, keeping your hand-drawn line wherever there is no street.
 - Switch between street map and satellite imagery.
 - Share the route as a link or as a standalone file.
 - The recipient needs no app: in the browser they see their live position, distance to the destination and distance from the route.
+- **Numbered stops:** place stops along the route (1, 2, 3…) and write a note for each one before sharing, such as “Pull over here and buy from the shop.” When the recipient gets within 50 m of a stop, its note appears on their map.
 
 ### 🔒 Security and privacy
 - **No account:** no sign-up, no email, no phone number, no password.
@@ -99,12 +129,22 @@ Draw your route on the map with your finger and send it as a link, so someone ca
 
 Dibuja tu ruta en el mapa con el dedo y envíala con un enlace para que alguien la siga paso a paso.
 
+### ¿Por qué esta app?
+A veces quieres indicarle a alguien cómo llegar, pero no por el camino que sugieren los mapas habituales. Por ejemplo:
+- una ruta más tranquila o más segura,
+- evitar averías u obras temporales,
+- calles y callejones que no aparecen en Google Maps,
+- atajos que Google Maps no sugiere.
+
+En estos casos, lo mejor es dibujar tu propia ruta del punto 1 al punto 2 y compartir exactamente esa.
+
 ### Funciones
 - Dibuja la ruta con un dedo y haz zoom con dos.
 - Ajuste automático de la ruta a calles y callejones, conservando tu trazo a mano donde no hay calle.
 - Cambia entre mapa de calles e imagen satelital.
 - Comparte la ruta con un enlace o con un archivo independiente.
 - Quien la recibe no necesita instalar nada: en el navegador ve su posición en vivo, la distancia al destino y la distancia a la ruta.
+- **Paradas numeradas:** coloca paradas a lo largo de la ruta (1, 2, 3…) y escribe una nota para cada una antes de compartir, por ejemplo «Para aquí y compra en la tienda». Cuando quien recibe la ruta esté a 50 m de una parada, su nota aparece en su mapa.
 
 ### 🔒 Seguridad y privacidad
 - **Sin cuenta:** sin registro, sin correo, sin teléfono y sin contraseña.
