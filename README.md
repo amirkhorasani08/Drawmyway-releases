@@ -29,6 +29,11 @@
 - گیرنده بدون نصب هیچ برنامه‌ای، در مرورگر موقعیت زنده‌اش، فاصله تا مقصد و فاصله از مسیر را می‌بیند.
 - **توقفگاه‌های شماره‌دار:** در هر نقطهٔ مسیر می‌توانی توقفگاه بگذاری (۱، ۲، ۳ و...) و پیش از اشتراک برای هر کدام توضیح بنویسی؛ مثلاً «اینجا نگه دار و از مغازه خرید کن». وقتی گیرنده به ۵۰ متری هر توقفگاه برسد، توضیح همان توقفگاه روی نقشه‌اش نمایش داده می‌شود.
 
+### 🌍 یازده زبان، یک مسیر
+اپ به ۱۱ زبان در دسترس است: فارسی، انگلیسی، عربی، اسپانیایی، آلمانی، فرانسوی، ژاپنی، چینی، سوئدی، کره‌ای و روسی. فارسی و عربی کاملاً راست‌به‌چپ نمایش داده می‌شوند.
+
+وقتی مسیری را می‌فرستی، لینک و توضیح توقفگاه‌ها به همان زبانی که اپ را با آن به کار می‌بری باز می‌شوند. اما گیرنده هم آزاد است: با یک لمس می‌تواند صفحه را به زبان خودش ببیند. تو به زبان خودت می‌نویسی و او به زبان خودش راه را پیدا می‌کند.
+
 ### 🔒 امنیت و حریم خصوصی
 - **بدون حساب کاربری:** نه ثبت‌نام لازم است، نه ایمیل، نه شماره تلفن، نه رمز.
 - **موقعیت شما ذخیره نمی‌شود:** موقعیت فقط روی گوشی خودتان و در مرورگر گیرنده استفاده می‌شود و به هیچ سروری فرستاده یا جایی نگه داشته نمی‌شود.
@@ -70,6 +75,11 @@
 - يرى المستلم في المتصفح، دون تثبيت أي تطبيق، موقعه المباشر والمسافة إلى الوجهة والبعد عن المسار.
 - **محطات توقف مرقّمة:** يمكنك وضع محطات توقف على المسار (١، ٢، ٣...) وكتابة وصف لكل منها قبل المشاركة؛ مثلًا «توقف هنا واشترِ من المتجر». عندما يقترب المستلم إلى مسافة ٥٠ مترًا من أي محطة، يظهر وصفها على خريطته.
 
+### 🌍 إحدى عشرة لغة، مسار واحد
+التطبيق متاح بـ ١١ لغة: الفارسية، الإنجليزية، العربية، الإسبانية، الألمانية، الفرنسية، اليابانية، الصينية، السويدية، الكورية والروسية. وتُعرض الفارسية والعربية من اليمين إلى اليسار بالكامل.
+
+عندما ترسل مسارًا، يُفتح الرابط وأوصاف محطات التوقف باللغة التي تستخدم بها التطبيق. لكن المستلم حرّ أيضًا: بلمسة واحدة يمكنه عرض الصفحة بلغته. أنت تكتب بلغتك، وهو يجد طريقه بلغته.
+
 ### 🔒 الأمان والخصوصية
 - **بلا حساب:** لا تسجيل، ولا بريد إلكتروني، ولا رقم هاتف، ولا كلمة مرور.
 - **موقعك لا يُخزَّن:** يُستخدم الموقع على هاتفك وفي متصفح المستلم فقط، ولا يُرسَل إلى أي خادم ولا يُحفَظ في أي مكان.
@@ -109,6 +119,11 @@ In these cases the best option is to draw your own custom route from point 1 to 
 - The recipient needs no app: in the browser they see their live position, distance to the destination and distance from the route.
 - **Numbered stops:** place stops along the route (1, 2, 3…) and write a note for each one before sharing, such as “Pull over here and buy from the shop.” When the recipient gets within 50 m of a stop, its note appears on their map.
 
+### 🌍 Eleven languages, one route
+The app speaks 11 languages: Persian, English, Arabic, Spanish, German, French, Japanese, Chinese, Swedish, Korean and Russian, with full right-to-left layout for Persian and Arabic.
+
+When you share a route, the link and your stop notes open in the language you use the app in. But the recipient is free too: with one tap they can switch the page to their own language. You write in yours, and they find their way in theirs.
+
 ### 🔒 Security and privacy
 - **No account:** no sign-up, no email, no phone number, no password.
 - **Your location is never stored:** it is used only on your phone and in the recipient's browser, and is never sent to or kept on any server.
@@ -145,6 +160,11 @@ En estos casos, lo mejor es dibujar tu propia ruta del punto 1 al punto 2 y comp
 - Comparte la ruta con un enlace o con un archivo independiente.
 - Quien la recibe no necesita instalar nada: en el navegador ve su posición en vivo, la distancia al destino y la distancia a la ruta.
 - **Paradas numeradas:** coloca paradas a lo largo de la ruta (1, 2, 3…) y escribe una nota para cada una antes de compartir, por ejemplo «Para aquí y compra en la tienda». Cuando quien recibe la ruta esté a 50 m de una parada, su nota aparece en su mapa.
+
+### 🌍 Once idiomas, una ruta
+La app habla 11 idiomas: persa, inglés, árabe, español, alemán, francés, japonés, chino, sueco, coreano y ruso, con diseño de derecha a izquierda completo para persa y árabe.
+
+Cuando compartes una ruta, el enlace y las notas de las paradas se abren en el idioma en que usas la app. Pero quien la recibe también es libre: con un toque puede cambiar la página a su propio idioma. Tú escribes en el tuyo, y esa persona encuentra el camino en el suyo.
 
 ### 🔒 Seguridad y privacidad
 - **Sin cuenta:** sin registro, sin correo, sin teléfono y sin contraseña.
